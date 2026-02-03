@@ -64,9 +64,9 @@ Focused on clean UI and responsive design
 
 ## 📊 GitHub at a glance
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshgupta927&show_icons=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshgupta927&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshgupta927&layout=compact&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshgupta927&layout=compact&theme=tokyonight)
 
 ---
 
