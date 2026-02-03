@@ -43,16 +43,32 @@ Focused on clean UI and responsive design
 ---
 
 ## 🛠️ Toolbox
-**Languages**  
-`Python` `Java` `JavaScript` `HTML` `CSS`
 
-**AI & Data**  
-`Machine Learning` `Pandas` `NumPy` `Scikit-learn` `LLMs`
+### 🧑‍💻 Programming Languages
+`C` • `Python` • `Java` • `JavaScript` • `HTML5` • `CSS3`
 
-**Frameworks & Tools**  
-`Flask` `Streamlit` `Git` `APIs` `VS Code`
+### 🤖 AI, ML & Deep Learning
+`Machine Learning` • `Deep Learning` • `ResNet-50` •  
+`Transfer Learning` • `Image Classification` •  
+`Pandas` • `NumPy` • `Scikit-learn` • `EDA` • `LLMs` • `Prompt Engineering`
+
+### 🧠 Computer Vision
+`CNNs` • `PoseNet` • `Pretrained Models` • `Feature Extraction`
+
+### 🌐 Web Development
+`Flask` • `Streamlit` • `REST APIs` • `Responsive Design`
+
+### ☁️ Cloud & Deployment
+`AWS (Basics)` • `S3` • `CloudFront` • `EC2 (Intro)` • `Static Site Hosting`
+
+### 🗄️ Databases
+`MySQL` • `MongoDB`
+
+### 🧰 Tools & Platforms
+`Git` • `GitHub` • `VS Code` • `Jupyter Notebook` • `Google Colab` • `Postman`
 
 ---
+
 
 ## 🏅 Experience
 **AICTE – Edunet Foundation Intern**  
@@ -62,10 +78,6 @@ Focused on clean UI and responsive design
 
 ---
 
-## 📊 GitHub at a glance
-![Stats](https://github-readme-stats.vercel.app/api?username=harshgupta927&show_icons=true)
-
----
 
 ## 🌐 Let’s connect
 - 💼 LinkedIn: https://linkedin.com/in/harshgupta7497  
